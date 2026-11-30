@@ -1,5 +1,11 @@
 # DXF Agent Workbench – Project Memory
 
+## Dual loop (middleware)
+
+This file is **#CORE**. The dual-loop operating model (Loop 1 task, Loop 2 meta) is **#MIDDLEWARE**:
+`$PROJECTS_ROOT\dsh-router\workspace\agent-protocol\DUAL_LOOP.md`. Read it at the start of every session.
+Where the two conflict, this file wins.
+
 ## For AI Agents
 - Start with [AGENTS.md](AGENTS.md) for operational rules.
 - See [CLAUDE.md](CLAUDE.md) for architecture decisions.
