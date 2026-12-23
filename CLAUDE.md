@@ -2,7 +2,7 @@
 
 ## For AI Agents
 - Start with [AGENTS.md](AGENTS.md) for operational rules.
-- See [CLAUDE.md](CLAUDE.md) for architecture decisions.
+- See [docs/architecture/overview.md](docs/architecture/overview.md) for architecture decisions.
 - Entry point: `dxf_agent.export.orthographic:main`.
 
 ## Core Constraints
@@ -11,7 +11,7 @@
 - All coordinate systems must remain in engineering units (mm/in).
 - Do not discard DXF entities silently; log unknowns.
 - Large assets (>1 MB) belong in `.data/`, not Git.
-claud
+
 ## Before Coding
 - Check `git status` and current branch.
 - Read relevant docs in `docs/architecture/`.
