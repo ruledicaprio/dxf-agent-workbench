@@ -52,5 +52,5 @@ always go to stderr, so stdout is safe to parse in both modes.
 ## Commits
 
 - Keep commits small and focused.  
-- Use conventional commit prefixes: eat:, ix:, chore:, docs:, perf:, 	est:.  
+- Use conventional commit prefixes: feat:, fix:, chore:, docs:, perf:, test:.  
 - Never commit large binary files (DXF, PNG, SVG) to Git; use .gitignore.
